@@ -1,0 +1,911 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Safe Watch - Cybersecurity for All</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <style>.card-title {
+  color: #1f2937; /* text-gray-800 */
+}
+</style>
+</head>
+<body class="bg-blue-300 text-gray-900">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Safe Watch - Cybersecurity for All</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <style>.card-title {
+  color: #1f2937; /* text-gray-800 */
+}
+</style>
+</head>
+<body class="bg-blue-300 text-gray-900"> -->
+
+  <!-- Navbar -->
+<nav class="bg-blue-950 sticky top-0 z-50 shadow-md">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between h-16 items-center">
+      
+      <!-- Logo 
+      <div class="text-white text-2xl font-bold">SafeWatch</div>-->
+      <div class="text-2xl font-bold flex items-center space-x-2">
+        <img src="Blue Minimalist Skincare Logo.png" alt="Logo" class="h-8 w-8 object-contain">
+        <span>SafeWatch</span>
+      </div>
+      
+      
+      <!-- Desktop Links -->
+      <div class="hidden md:flex space-x-6 items-center">
+        <a href="#scanner" class="text-white hover:text-yellow-300 transition font-medium">Scanner</a>
+        <a href="#awareness" class="text-white hover:text-yellow-300 transition font-medium">Awareness</a>
+        <a href="#report" class="text-white hover:text-yellow-300 transition font-medium">Report</a>
+        <a href="#community" class="text-white hover:text-yellow-300 transition font-medium">Community</a>
+        <a href="#contact" class="text-white hover:text-yellow-300 transition font-medium">Contact</a>
+
+        <!-- Login/Signup Buttons -->
+        <a href="#login" class="bg-yellow-400 text-black font-semibold px-3 py-1 rounded hover:bg-yellow-300 transition">Login</a>
+        <a href="#signup" class="border border-yellow-400 text-yellow-400 font-semibold px-3 py-1 rounded hover:bg-yellow-400 hover:text-black transition">Sign Up</a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button id="menuButton" class="md:hidden text-white focus:outline-none">
+        <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" 
+          viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" 
+            d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Dropdown -->
+  <div id="mobileMenu" class="hidden md:hidden flex-col bg-blue-700">
+    <a href="#scanner" class="block text-white px-4 py-2 hover:bg-blue-600">Scanner</a>
+    <a href="#awareness" class="block text-white px-4 py-2 hover:bg-blue-600">Awareness</a>
+    <a href="#report" class="block text-white px-4 py-2 hover:bg-blue-600">Report</a>
+    <a href="#community" class="block text-white px-4 py-2 hover:bg-blue-600">Community</a>
+    <a href="#contact" class="block text-white px-4 py-2 hover:bg-blue-600">Contact</a>
+    <!-- Mobile Login/Signup -->
+    <a href="#login" class="block bg-yellow-400 text-black font-semibold px-4 py-2 rounded hover:bg-yellow-300 transition my-1 mx-4">Login</a>
+    <a href="#signup" class="block border border-yellow-400 text-yellow-400 font-semibold px-4 py-2 rounded hover:bg-yellow-400 hover:text-black transition my-1 mx-4">Sign Up</a>
+  </div>
+</nav>
+
+  <!-- <nav class="flex justify-between items-center bg-blue-800 text-white px-8 py-4 shadow-md sticky top-0 z-50">
+    <div class="text-3xl font-bold">SafeWatch</div>
+    <ul class="flex gap-8 text-lg font-medium">
+      <li><a href="#scanner" class="hover:text-yellow-300 transition">Scanner</a></li>
+      <li><a href="#awareness" class="hover:text-yellow-300 transition">Awareness</a></li>
+      <li><a href="#report" class="hover:text-yellow-300 transition">Report</a></li>
+      <li><a href="#community" class="hover:text-yellow-300 transition">Community</a></li>
+    </ul>
+  </nav> -->
+
+  <!-- Hero -->
+  <section class="bg-blue-950 text-white text-center py-20 px-4">
+    <h1 class="text-4xl md:text-5xl font-bold mb-4">Your Cybersecurity Companion</h1>
+    <p class="text-lg md:text-xl mb-6">Scan, Learn, Report & Stay Protected — All in One Platform</p>
+    <a href="#scanner" class="bg-yellow-400 text-black font-bold py-3 px-6 rounded hover:bg-yellow-300 transition">Try Our AI Scanner</a>
+  </section>
+
+  <!-- Scanner -->
+<section id="scanner" class="bg-gray-100 py-16">
+  <div class="max-w-2xl mx-auto bg-white rounded-xl shadow-lg p-8">
+    
+    <!-- Header -->
+    <div class="text-center mb-6">
+      <h2 class="text-3xl font-bold text-blue-950 mb-2">AI Scam Detector</h2>
+      <p class="text-gray-500">Check links, emails, or phone numbers for scams using AI-powered detection</p>
+    </div>
+    
+    <!-- Input + Button -->
+    <form onsubmit="scanScam(); return false;" class="flex flex-col sm:flex-row gap-3">
+      <input 
+        id="inputLink" 
+        type="text" 
+        placeholder="Paste link, email or phone number..." 
+        class="flex-1 border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500 transition" 
+      />
+      <button 
+        type="submit" 
+        class="bg-blue-950 text-white font-semibold px-6 py-3 rounded-lg hover:bg-blue-600 transition">
+        Scan Now
+      </button>
+    </form>
+    
+    <!-- Result -->
+    <div id="scanResult" class="mt-4 text-center font-medium text-lg"></div>
+  </div>
+</section>
+
+  <!-- Awareness Hub -->
+  <section id="awareness" class="py-16 bg-white">
+  <div class="max-w-7xl mx-auto px-4">
+    <!-- Quiz Section -->
+<div class="mt-16 bg-gray-100 p-6 rounded-lg shadow">
+    <h3 class="text-2xl font-bold text-blue-900 text-center mb-4">Test Your Cyber Awareness</h3>
+    <form id="quizForm" class="space-y-6">
+  
+      <!-- Q1 -->
+      <div>
+        <p class="font-medium text-gray-700">1. What is phishing?</p>
+        <div class="space-y-1 ml-4 mt-2 text-sm">
+          <label><input type="radio" name="q1" value="a"> A type of fishing game</label><br>
+          <label><input type="radio" name="q1" value="b"> Fake emails/websites to steal info</label><br>
+          <label><input type="radio" name="q1" value="c"> A virus for mobile phones</label>
+        </div>
+      </div>
+  
+      <!-- Q2 -->
+      <div>
+        <p class="font-medium text-gray-700">2. What should a strong password contain?</p>
+        <div class="space-y-1 ml-4 mt-2 text-sm">
+          <label><input type="radio" name="q2" value="a"> Your birthdate</label><br>
+          <label><input type="radio" name="q2" value="b"> Your name only</label><br>
+          <label><input type="radio" name="q2" value="c"> A mix of letters, numbers, symbols</label>
+        </div>
+      </div>
+  
+      <div class="text-center">
+        <button type="submit" class="mt-4 bg-blue-950 text-white px-6 py-2 rounded hover:bg-blue-700">Submit Answers</button>
+      </div>
+  
+      <div id="quizResult" class="text-center mt-4 font-semibold text-lg"></div>
+    </form>
+  </div>
+  
+    <!-- Header -->
+    <div class="text-center mb-10">
+      <h2 class="text-3xl font-bold text-blue-900 mb-2">Cyber Awareness Hub</h2>
+      <p class="text-gray-500">Interactive learning to help you stay safe online</p>
+    </div>
+
+    <!-- Cards Grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      
+      <!-- Card 1 -->
+      <div class="bg-gray-50 p-6 rounded-lg shadow hover:shadow-lg hover:-translate-y-1 transition transform">
+        <div class="flex items-center justify-center mb-4">
+          <div class="bg-blue-100 rounded-full p-3">
+            <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 12H9m12 0A9 9 0 11 3 12a9 9 0 0118 0z" />
+            </svg>
+          </div>
+        </div>
+        <h3 class="text-xl font-semibold text-gray-800 mb-2 text-center">Video Lessons</h3>
+        <p class="text-gray-500 text-center text-sm">Learn about phishing, OTP frauds, and job scams through short, simple videos.</p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-gray-50 p-6 rounded-lg shadow hover:shadow-lg hover:-translate-y-1 transition transform">
+        <div class="flex items-center justify-center mb-4">
+          <div class="bg-blue-100 rounded-full p-3">
+            <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m2 0a2 2 0 100-4 2 2 0 000 4zM7 12a2 2 0 100-4 2 2 0 000 4z" />
+            </svg>
+          </div>
+        </div>
+        <h3 class="text-xl font-semibold text-gray-800 mb-2 text-center">Interactive Quizzes</h3>
+        <p class="text-gray-500 text-center text-sm">Test your knowledge and earn badges as you level up your cyber awareness.</p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-gray-50 p-6 rounded-lg shadow hover:shadow-lg hover:-translate-y-1 transition transform">
+        <div class="flex items-center justify-center mb-4">
+          <div class="bg-blue-100 rounded-full p-3">
+            <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6 0A9 9 0 11 3 12a9 9 0 0118 0z" />
+            </svg>
+          </div>
+        </div>
+        <h3 class="text-xl font-semibold text-gray-800 mb-2 text-center">Downloadable Guides</h3>
+        <p class="text-gray-500 text-center text-sm">Access checklists and infographics to help protect yourself and your data.</p>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="bg-gray-50 p-6 rounded-lg shadow hover:shadow-lg hover:-translate-y-1 transition transform">
+        <div class="flex items-center justify-center mb-4">
+          <div class="bg-blue-100 rounded-full p-3">
+            <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 19V6h13M5 6H3m16 0h2M5 19h14M5 6l7 7 7-7" />
+            </svg>
+          </div>
+        </div>
+        <h3 class="text-xl font-semibold text-gray-800 mb-2 text-center">Cyber Safety Podcasts</h3>
+        <p class="text-gray-500 text-center text-sm">Listen to audio tips on staying safe while using the internet daily.</p>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="bg-gray-50 p-6 rounded-lg shadow hover:shadow-lg hover:-translate-y-1 transition transform">
+        <div class="flex items-center justify-center mb-4">
+          <div class="bg-blue-100 rounded-full p-3">
+            <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m0 0A9 9 0 113 12a9 9 0 0118 0z" />
+            </svg>
+          </div>
+        </div>
+        <h3 class="text-xl font-semibold text-gray-800 mb-2 text-center">Scam Trends Dashboard</h3>
+        <p class="text-gray-500 text-center text-sm">See real-time data on top frauds and risky regions to stay informed.</p>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="bg-gray-50 p-6 rounded-lg shadow hover:shadow-lg hover:-translate-y-1 transition transform">
+        <div class="flex items-center justify-center mb-4">
+          <div class="bg-blue-100 rounded-full p-3">
+            <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 11c1.38 0 2.5-1.12 2.5-2.5S13.38 6 12 6s-2.5 1.12-2.5 2.5S10.62 11 12 11zm0 2c-2.67 0-8 1.34-8 4v1h16v-1c0-2.66-5.33-4-8-4z" />
+            </svg>
+          </div>
+        </div>
+        <h3 class="text-xl font-semibold text-gray-800 mb-2 text-center">Password Checker</h3>
+        <p class="text-gray-500 text-center text-sm">Test your password strength and get tips for creating secure credentials.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+  <!-- Report Fraud -->
+ <section id="report" class="bg-blue-50 py-16">
+  <div class="max-w-7xl mx-auto px-4">
+    
+    <!-- Header -->
+    <div class="text-center mb-10">
+      <h2 class="text-3xl font-bold text-blue-950 mb-2">Report a Fraud</h2>
+      <p class="text-gray-600 max-w-2xl mx-auto">Help us fight cybercrime. Fill out the form below to securely report scams, phishing, or fraud incidents.</p>
+    </div>
+
+    <!-- Form -->
+    <form onsubmit="submitFraudReport(); return false;" class="bg-white rounded-lg shadow-lg p-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+      
+      <!-- Left Column -->
+      <div class="space-y-4">
+        <input type="text" id="fraudTitle" placeholder="Title (e.g. Fake Loan Offer)" 
+          class="w-full border border-gray-300 rounded-md p-3 focus:ring-2 focus:ring-blue-500 outline-none transition" />
+
+        <input type="email" id="fraudEmail" placeholder="Your Email (optional)" 
+          class="w-full border border-gray-300 rounded-md p-3 focus:ring-2 focus:ring-blue-500 outline-none transition" />
+
+        <input type="text" id="fraudPhone" placeholder="Your Phone (optional)" 
+          class="w-full border border-gray-300 rounded-md p-3 focus:ring-2 focus:ring-blue-500 outline-none transition" />
+      </div>
+
+      <!-- Right Column -->
+      <div class="flex flex-col h-full">
+        <textarea id="fraudDetails" rows="6" placeholder="Describe the incident..." 
+          class="flex-1 border border-gray-300 rounded-md p-3 focus:ring-2 focus:ring-blue-500 outline-none transition"></textarea>
+        <button type="submit"
+          class="mt-4 bg-blue-950 text-white font-semibold py-3 rounded-md hover:bg-blue-600 transition">
+          Submit Report
+        </button>
+      </div>
+
+    </form>
+
+    <!-- Result Message -->
+    <div id="reportResult" class="mt-4 text-center font-medium text-lg"></div>
+
+  </div>
+</section>
+
+
+  <!-- Community -->
+   <section id="community" class="py-16 bg-white">
+  <div class="max-w-7xl mx-auto px-4">
+
+    <!-- Header -->
+    <div class="text-center mb-10">
+      <h2 class="text-3xl font-bold text-blue-950 mb-2">Community Forum</h2>
+      <p class="text-gray-600 max-w-2xl mx-auto">Ask questions, share experiences, and help each other stay safe online.</p>
+    </div>
+
+    <!-- Search + Filter -->
+    <div class="flex flex-col md:flex-row justify-between gap-4 mb-6">
+      <input type="text" id="forumSearch" placeholder="Search posts..." 
+        class="border border-gray-300 rounded-md p-3 w-full md:w-1/3 focus:ring-2 focus:ring-blue-500 outline-none">
+      
+      <select id="forumFilter" class="border border-gray-300 rounded-md p-3 w-full md:w-1/4 focus:ring-2 focus:ring-blue-500 outline-none">
+        <option value="">Filter by Type</option>
+        <option value="phishing">Phishing</option>
+        <option value="otp">OTP Scam</option>
+        <option value="job">Fake Job</option>
+        <option value="loan">Loan Scam</option>
+      </select>
+    </div>
+
+    <!-- Posts Grid -->
+    <div id="forumPosts" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <!-- Example Post -->
+      <div class="bg-blue-50 rounded-lg shadow hover:shadow-lg p-4 transition relative">
+        <div class="absolute top-2 right-2 text-xs bg-blue-200 text-blue-800 px-2 py-1 rounded">#phishing</div>
+        <h3 class="text-lg font-semibold text-blue-800 mb-2">💬 Fake Job Offer Alert</h3>
+        <p class="text-gray-600 text-sm mb-2">I was offered a job that asked for upfront payment. Beware!</p>
+        <div class="flex justify-between items-center mt-2">
+          <span class="text-xs text-gray-500">Posted 2 hours ago</span>
+          <div class="flex items-center gap-2">
+            <button onclick="upvotePost(this)" class="text-blue-600 hover:text-blue-800 text-sm flex items-center">
+              👍 <span class="ml-1">3</span>
+            </button>
+            <button class="text-sm text-blue-950 hover:underline">Reply</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- More example posts ... (repeat similar cards, different tags/content) -->
+
+    </div>
+
+    <!-- New Post Button -->
+    <div class="text-center mt-10">
+      <a href="#report" class="inline-block bg-blue-950 text-white font-semibold py-3 px-6 rounded-lg hover:bg-blue-600 transition">
+        Share Your Story
+      </a>
+    </div>
+
+  </div>
+</section>
+
+ <!-- <section id="community" class="py-16 bg-white">
+  <div class="max-w-7xl mx-auto px-4">
+    
+   
+    <div class="text-center mb-10">
+      <h2 class="text-3xl font-bold text-blue-700 mb-2">Community Forum</h2>
+      <p class="text-gray-600 max-w-2xl mx-auto">Share your experiences, tips, and questions with others. Together, we can build a safer digital world.</p>
+    </div>
+
+    
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+    
+      <div class="bg-blue-50 rounded-lg shadow hover:shadow-lg p-4 transition">
+        <h3 class="text-lg font-semibold text-blue-800 mb-2">💬 Fake Job Offer Alert</h3>
+        <p class="text-gray-600 text-sm">I received an email offering a work-from-home job. They asked for an upfront fee. Beware!</p>
+        <div class="text-right mt-3">
+          <a href="#" class="text-blue-600 hover:underline text-sm">Read More →</a>
+        </div>
+      </div>
+
+      
+      <div class="bg-blue-50 rounded-lg shadow hover:shadow-lg p-4 transition">
+        <h3 class="text-lg font-semibold text-blue-800 mb-2">💬 How I Spotted a Phishing Link</h3>
+        <p class="text-gray-600 text-sm">The URL looked legit but was off by one letter. Always check before clicking!</p>
+        <div class="text-right mt-3">
+          <a href="#" class="text-blue-600 hover:underline text-sm">Read More →</a>
+        </div>
+      </div>
+
+      Post 3 
+      <div class="bg-blue-50 rounded-lg shadow hover:shadow-lg p-4 transition">
+        <h3 class="text-lg font-semibold text-blue-800 mb-2">💬 Share Your Experience</h3>
+        <p class="text-gray-600 text-sm">Have you faced a cyber threat recently? Share it here to help others stay safe.</p>
+        <div class="text-right mt-3">
+          <a href="#report" class="text-blue-600 hover:underline text-sm">Submit Your Story →</a>
+        </div>
+      </div>
+
+      Additional example posts (can copy-paste as needed) 
+      <div class="bg-blue-50 rounded-lg shadow hover:shadow-lg p-4 transition">
+        <h3 class="text-lg font-semibold text-blue-800 mb-2">💬 Tips for Stronger Passwords</h3>
+        <p class="text-gray-600 text-sm">Always use a mix of letters, numbers, and symbols. Avoid personal info in passwords.</p>
+        <div class="text-right mt-3">
+          <a href="#" class="text-blue-600 hover:underline text-sm">Read More →</a>
+        </div>
+      </div>
+
+      <div class="bg-blue-50 rounded-lg shadow hover:shadow-lg p-4 transition">
+        <h3 class="text-lg font-semibold text-blue-800 mb-2">💬 Warning: New Loan Scam</h3>
+        <p class="text-gray-600 text-sm">I was asked to pay processing fees upfront. Loan offers should never demand this!</p>
+        <div class="text-right mt-3">
+          <a href="#" class="text-blue-600 hover:underline text-sm">Read More →</a>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section> -->
+
+
+      <!-- Language Selector
+      <select id="langSelect" onchange="changeLanguage()" 
+        class="bg-blue-700 border border-blue-500 text-white text-sm rounded-md px-2 py-1 focus:outline-none">
+        <option value="en">English</option>
+        <option value="hi">हिन्दी</option>
+      </select>
+    </div>
+  </div>
+</nav>
+
+<form onsubmit="submitFraudReport(); return false;" class="space-y-4">
+  <input type="text" id="fraudTitle" placeholder="Title (e.g. Fake Loan Offer)" class="w-full border rounded p-3">
+  <input type="email" id="fraudEmail" placeholder="Your Email (optional)" class="w-full border rounded p-3">
+  <textarea id="fraudDetails" rows="5" placeholder="Describe the incident..." class="w-full border rounded p-3"></textarea>
+  
+  <label class="flex items-center space-x-2 text-sm text-gray-600">
+    <input type="checkbox" id="fraudAnon" class="border-gray-300">
+    <span>Submit anonymously</span>
+  </label>
+  
+  <button type="submit" class="bg-blue-700 text-white py-2 px-4 rounded">Submit Report</button>
+</form> -->
+ <!-- <footer> -->
+  <footer class="bg-blue-950 text-white pt-10 pb-6">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
+
+    <!-- Company Info -->
+    <div>
+      <h3 class="text-xl font-bold mb-2">SafeWatch</h3>
+      <p class="text-sm">Your cybersecurity companion — Stay safe, stay alert. Together, we build a secure digital future.</p>
+    </div>
+
+    <!-- Quick Links -->
+    <div>
+      <h4 class="text-lg font-semibold mb-2">Quick Links</h4>
+      <ul class="space-y-1">
+        <li><a href="#scanner" class="hover:text-yellow-300 transition">AI Scam Detector</a></li>
+        <li><a href="#awareness" class="hover:text-yellow-300 transition">Cyber Awareness Hub</a></li>
+        <li><a href="#report" class="hover:text-yellow-300 transition">Report Fraud</a></li>
+        <li><a href="#community" class="hover:text-yellow-300 transition">Community Forum</a></li>
+      </ul>
+    </div>
+
+    <!-- Resources -->
+    <div>
+      <h4 class="text-lg font-semibold mb-2">Resources</h4>
+      <ul class="space-y-1">
+        <li><a href="#" class="hover:text-yellow-300 transition">Privacy Policy</a></li>
+        <li><a href="#" class="hover:text-yellow-300 transition">Terms of Service</a></li>
+        <li><a href="#" class="hover:text-yellow-300 transition">Help Center</a></li>
+        <li><a href="#" class="hover:text-yellow-300 transition">Contact Support</a></li>
+      </ul>
+    </div>
+
+    <!-- Connect With Us -->
+       <div>
+      <h4 class="text-white font-semibold mb-3">Follow Us</h4>
+      <div class="flex space-x-4">
+        <a href="#" class="hover:text-yellow-300" aria-label="Twitter">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+        </a>
+        <a href="#" class="hover:text-yellow-300" aria-label="LinkedIn">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M16 8a6 6 0 016 6v6h-4v-6a2 2 0 00-4 0v6h-4v-6a6 6 0 016-6zM2 9h4v12H2zM4 3a2 2 0 110 4 2 2 0 010-4z"/></svg>
+        </a>
+        <a href="#" class="hover:text-yellow-300" aria-label="GitHub">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 008 11c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.7-1.4-1.7-1.1-.8.1-.8.1-.8 1.2.1 1.8 1.3 1.8 1.3 1 .1 1.7-.8 2-.8s.9.5 1.2.7c1.2 0 2.5-.4 3.5-1 0-.1.1-.4.1-.7-3.2-.4-6.5-1.6-6.5-7.1 0-1.6.6-3 1.5-4.1-.1-.4-.5-2 .1-4.1 0 0 1.2-.4 4 .2 1.1-.3 2.3-.5 3.5-.5s2.4.2 3.5.5c2.8-.6 4-.2 4-.2.6 2.1.2 3.7.1 4.1.9 1.1 1.5 2.5 1.5 4.1 0 5.5-3.3 6.7-6.5 7.1.1.3.2.6.2.9v2.7c0 .3.2.7.8.6A11.5 11.5 0 0023.5 12C23.5 5.73 18.27.5 12 .5z"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+
+
+  <div class="border-t border-blue-600 mt-6 pt-4 text-center text-sm text-gray-300">
+    © 2025 SafeWatch. All rights reserved.
+  </div>
+</footer>
+
+
+  <!-- Chatbot Floating Button & Box -->
+  <div class="fixed bottom-6 right-6 z-50">
+    <button onclick="toggleChat()" class="bg-blue-700 text-white rounded-full p-4 shadow-lg hover:bg-blue-600 transition">
+      💬
+    </button>
+    <div id="chatWindow" class="hidden w-72 bg-white border border-gray-300 rounded-lg shadow-lg mt-2">
+      <div class="bg-blue-700 text-white p-2 rounded-t-lg">SafeBot</div>
+      <div id="chatBox" class="p-2 h-56 overflow-y-auto text-sm">
+        <div class="text-gray-500">🤖 SafeBot: Hi! How can I assist you today?</div>
+      </div>
+      <div class="flex">
+        <input id="userMessage" type="text" placeholder="Type here..." class="w-full border-t border-gray-300 p-2 text-sm focus:outline-none" />
+        <button onclick="chatBotReply()" class="bg-blue-700 text-white px-3">▶</button>
+      </div>
+    </div>
+  </div>
+<script>
+  gsap.registerPlugin(ScrollTrigger);
+
+  // Scam Scanner
+  function scanScam() {
+    const inputVal = document.getElementById("inputLink").value.trim();
+    const resultDiv = document.getElementById("scanResult");
+
+    if (!inputVal) {
+      resultDiv.innerHTML =
+        "❗ Please enter a link, email, or number.";
+
+      resultDiv.className =
+        "mt-4 text-center font-medium text-lg text-red-600";
+
+      return;
+    }
+
+    resultDiv.innerHTML = "🔍 Scanning...";
+
+    resultDiv.className =
+      "mt-4 text-center font-medium text-lg text-gray-600";
+
+    setTimeout(() => {
+
+      if (/(free|win|loan|click here|urgent|lottery)/i.test(inputVal)) {
+
+        resultDiv.innerHTML =
+          "⚠ Potential Scam Detected!";
+
+        resultDiv.className =
+          "mt-4 text-center font-medium text-lg text-red-600";
+
+      } else {
+
+        resultDiv.innerHTML =
+          "✅ No scam indicators found.";
+
+        resultDiv.className =
+          "mt-4 text-center font-medium text-lg text-green-600";
+      }
+
+    }, 1500);
+  }
+
+  // Language Change
+  function changeLanguage() {
+
+    const lang =
+      document.getElementById("langSelect")?.value;
+
+    if (!lang) return;
+
+    const reportTitle =
+      document.getElementById("reportTitle");
+
+    const reportDesc =
+      document.getElementById("reportDesc");
+
+    if (!reportTitle || !reportDesc) return;
+
+    if (lang === "hi") {
+
+      reportTitle.innerText =
+        "धोखाधड़ी की रिपोर्ट करें";
+
+      reportDesc.innerText =
+        "सुरक्षित रूप से अपनी रिपोर्ट सबमिट करें और सभी को सुरक्षित रखें।";
+
+    } else {
+
+      reportTitle.innerText =
+        "Report a Fraud";
+
+      reportDesc.innerText =
+        "Help keep everyone safe — submit your fraud report securely.";
+    }
+  }
+
+  // Fraud Report
+  function submitFraudReport() {
+
+    const title =
+      document.getElementById("fraudTitle").value.trim();
+
+    const details =
+      document.getElementById("fraudDetails").value.trim();
+
+    const resultDiv =
+      document.getElementById("reportResult");
+
+    if (!title || !details) {
+
+      resultDiv.innerHTML =
+        "❗ Please fill in both title and details.";
+
+      resultDiv.className =
+        "mt-4 text-center font-medium text-lg text-red-600";
+
+      return;
+    }
+
+    resultDiv.innerHTML =
+      "✅ Your report has been submitted. Thank you!";
+
+    resultDiv.className =
+      "mt-4 text-center font-medium text-lg text-green-600";
+
+    document.getElementById("fraudTitle").value = "";
+    document.getElementById("fraudEmail").value = "";
+    document.getElementById("fraudPhone").value = "";
+    document.getElementById("fraudDetails").value = "";
+  }
+
+  // Forum Post
+  function submitForumPost() {
+
+    const title =
+      document.getElementById("forumTitle")?.value.trim();
+
+    const content =
+      document.getElementById("forumContent")?.value.trim();
+
+    const resultDiv =
+      document.getElementById("forumResult");
+
+    if (!title || !content) {
+
+      if (resultDiv) {
+
+        resultDiv.innerHTML =
+          "❗ Please fill in title and content.";
+
+        resultDiv.className =
+          "mt-4 text-center text-lg font-medium text-red-600";
+      }
+
+      return;
+    }
+
+    if (resultDiv) {
+
+      resultDiv.innerHTML =
+        "✅ Post submitted.";
+
+      resultDiv.className =
+        "mt-4 text-center text-lg font-medium text-green-600";
+    }
+  }
+
+  // Upvote
+  function upvotePost(button) {
+
+    let count =
+      parseInt(button.querySelector("span").textContent);
+
+    count++;
+
+    button.querySelector("span").textContent = count;
+  }
+
+  // Search Forum
+  document
+    .getElementById("forumSearch")
+    ?.addEventListener("input", function () {
+
+      const query =
+        this.value.toLowerCase();
+
+      document
+        .querySelectorAll("#forumPosts > div")
+        .forEach(post => {
+
+          const text =
+            post.textContent.toLowerCase();
+
+          post.style.display =
+            text.includes(query)
+              ? "block"
+              : "none";
+        });
+    });
+
+  // Filter Forum
+  document
+    .getElementById("forumFilter")
+    ?.addEventListener("change", function () {
+
+      const tag = this.value;
+
+      document
+        .querySelectorAll("#forumPosts > div")
+        .forEach(post => {
+
+          const hasTag =
+            post.querySelector(".absolute")
+              ?.textContent.includes(`#${tag}`);
+
+          post.style.display =
+            !tag || hasTag
+              ? "block"
+              : "none";
+        });
+    });
+
+  // Mobile Menu
+  const menuButton =
+    document.getElementById("menuButton");
+
+  const mobileMenu =
+    document.getElementById("mobileMenu");
+
+  if (menuButton && mobileMenu) {
+
+    menuButton.addEventListener("click", () => {
+
+      mobileMenu.classList.toggle("hidden");
+    });
+  }
+
+  // Chat Toggle
+  function toggleChat() {
+
+    const chat =
+      document.getElementById("chatWindow");
+
+    chat.classList.toggle("hidden");
+
+    if (!chat.classList.contains("hidden")) {
+
+      gsap.from(chat, {
+        duration: 0.5,
+        opacity: 0,
+        y: 20
+      });
+    }
+  }
+
+  // Chatbot Reply
+  function chatBotReply() {
+
+    const userInput =
+      document.getElementById("userMessage").value;
+
+    if (!userInput.trim()) return;
+
+    const chatBox =
+      document.getElementById("chatBox");
+
+    chatBox.innerHTML += `
+      <div class="text-black">
+        👤 You: ${userInput}
+      </div>
+    `;
+
+    setTimeout(() => {
+
+      chatBox.innerHTML += `
+        <div class="text-gray-500">
+          🤖 SafeBot:
+          Please visit our sections or describe your issue in detail!
+        </div>
+      `;
+
+      chatBox.scrollTop =
+        chatBox.scrollHeight;
+
+    }, 1000);
+
+    document.getElementById("userMessage").value = "";
+  }
+
+  // Navbar Animation
+  gsap.from("nav", {
+    duration: 1,
+    y: -100,
+    opacity: 0,
+    ease: "bounce"
+  });
+
+  // Section Animation
+  gsap.from("section", {
+    duration: 1,
+    opacity: 0,
+    y: 30,
+    stagger: 0.3
+  });
+
+  // DOM Loaded
+  document.addEventListener("DOMContentLoaded", () => {
+
+    // Awareness Cards
+    const cards =
+      document.querySelectorAll("#awareness .grid > div");
+
+    gsap.set(cards, {
+      opacity: 0,
+      y: 50,
+    });
+
+    cards.forEach((card, i) => {
+
+      const title =
+        card.querySelector("h3");
+
+      gsap.to(card, {
+
+        scrollTrigger: {
+          trigger: card,
+          start: "top 80%",
+        },
+
+        opacity: 1,
+        y: 0,
+        backgroundColor: "#e0f2fe",
+        duration: 0.8,
+        delay: i * 0.1,
+        ease: "power2.out",
+      });
+
+      gsap.to(title, {
+
+        scrollTrigger: {
+          trigger: card,
+          start: "top 80%",
+        },
+
+        color: "#1d4ed8",
+        duration: 0.8,
+        delay: i * 0.1 + 0.2,
+        ease: "power2.out",
+      });
+    });
+
+    // Quiz
+    const quizForm =
+      document.getElementById("quizForm");
+
+    if (quizForm) {
+
+      quizForm.addEventListener("submit", function (e) {
+
+        e.preventDefault();
+
+        let score = 0;
+
+        if (
+          document.querySelector(
+            'input[name="q1"]:checked'
+          )?.value === "b"
+        ) score++;
+
+        if (
+          document.querySelector(
+            'input[name="q2"]:checked'
+          )?.value === "c"
+        ) score++;
+
+        const result =
+          document.getElementById("quizResult");
+
+        result.textContent =
+          `✅ You scored ${score}/2`;
+
+        result.className =
+          score === 2
+            ? "text-green-600 text-center mt-4 font-semibold"
+            : "text-orange-500 text-center mt-4 font-semibold";
+      });
+    }
+
+    // Smooth Scroll
+    document
+      .querySelectorAll('a[href^="#"]')
+      .forEach(anchor => {
+
+        anchor.addEventListener("click", function (e) {
+
+          e.preventDefault();
+
+          const target =
+            document.querySelector(
+              this.getAttribute("href")
+            );
+
+          if (target) {
+
+            target.scrollIntoView({
+              behavior: "smooth"
+            });
+          }
+        });
+      });
+  });
+</script>
